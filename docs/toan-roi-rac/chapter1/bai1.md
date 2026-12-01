@@ -110,7 +110,7 @@ title: "Bài 1: MỆNH ĐỀ VÀ CÁC PHÉP TOÁN MỆNH ĐỀ"
 
 - Phép nối rời của hai mệnh đề $P$ và $Q$ được kí hiệu bởi $P \vee Q$ (đọc là “$P$ hay $Q$”).
 
-- **Chân trị của $P$ ∨ $Q$ là 0 nếu cả $P$ lẫn $Q$ đều có chân trị là 0.** Trong các trường hợp khác $P ∨ Q$ có chân trị là 0.
+- **Chân trị của $P$ ∨ $Q$ là 0 nếu cả $P$ lẫn $Q$ đều có chân trị là 0.** Trong các trường hợp khác $P ∨ Q$ có chân trị là 1.
 
 - **Bảng chân trị:**
 
